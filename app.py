@@ -30,16 +30,15 @@ def index():
     <html lang="tr">
     <head>
         <meta charset="UTF-8">
-        <title>AYDIN AUTO - API Sunucusu</title>
+        <title>AYDIN AUTO - API</title>
         <style>
-            body { background: #111; color: #fff; font-family: Arial, sans-serif; margin: 0; padding: 40px; text-align: center; }
+            body { background: #111; color: #fff; font-family: Arial, sans-serif; text-align: center; padding-top: 50px; }
             h1 { color: #ff2a5f; }
-            p { color: #888; }
         </style>
     </head>
     <body>
         <h1>AYDIN AUTO Backend Aktif!</h1>
-        <p>Bu adres sitenin arkasinda calisan veri merkezidir.</p>
+        <p>Sistem sorunsuz calisiyor.</p>
     </body>
     </html>
 """)
